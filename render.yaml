@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sofa-video-gif-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
